@@ -1,5 +1,15 @@
 # Online Bookstore — Fullstack Kubernetes Deployment & Monitoring Solution
 
+## Student Submission Details
+
+| Field | Value |
+|---|---|
+| Student Name | Ayush Goyal (`AyushGoyal_202401100300083`) |
+| University Roll Number | `202401100300083` |
+| GitHub Username | `Ayushgit28` |
+| Forked Repository URL | `https://github.com/Ayushgit28/SSED-ESE-Set-A` |
+| Upstream Repository URL | `https://github.com/atindeRR/SSED-ESE-Set-A` |
+
 ## Project Overview & Repository Structure
 
 This repository implements the complete containerization, Kubernetes deployment (**Q1**), and Prometheus + Grafana monitoring, dashboarding, and alerting (**Q2**) for the **Online Bookstore** application.
